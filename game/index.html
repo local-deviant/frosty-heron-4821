@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EMBER ORBIT — an original arcade game</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='%68ttp%3A%2F%2Fwww.w3.org%2F2000%2Fsvg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='13' fill='%2307060f'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%23ff5a1f'/%3E%3Ccircle cx='16' cy='16' r='3' fill='%23ffb02e'/%3E%3C/svg%3E">
+<style>
+  html, body { margin: 0; padding: 0; background: #07060f; height: 100%; overflow: hidden; }
+  body { display: flex; align-items: center; justify-content: center; }
+  #game { display: block; background: #07060f; cursor: crosshair; }
+  #mute-label {
+    position: fixed; right: 12px; bottom: 10px;
+    color: #9d94c7; font: 11px monospace; letter-spacing: 1px;
+    user-select: none; pointer-events: none;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" width="960" height="640"></canvas>
+<div id="mute-label">SOUND ON (M)</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
